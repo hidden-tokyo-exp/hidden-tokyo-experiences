@@ -121,6 +121,7 @@ background:var(--accent); transition:right .3s cubic-bezier(.22,.61,.36,1);
 .stat b { display:block; font-family:'Shippori Mincho',serif; font-size:1.85rem; font-weight:700; color:var(--accent); line-height:1; }
 .stat span { display:block; margin-top:.3rem; font-size:.72rem; color:var(--muted); text-transform:uppercase; letter-spacing:.07em; font-weight:600; }
 
+.serial-card[hidden] { display:none !important; }
 /* ---------- Mobile sticky book bar ---------- */
 .mobile-cta {
 position:fixed; left:0; right:0; bottom:0; z-index:60; display:none;
@@ -499,6 +500,8 @@ footer a.social { font-weight:600; text-decoration:none; }
 .guide-photo { width:170px; height:170px; }
 .book-in { grid-template-columns:1fr !important; text-align:center; justify-items:center; }
 .book-in > a { max-width:180px; }
+.serial-card { grid-template-columns:1fr !important; }
+.serial-card > div { padding:0 1.2rem 1.3rem !important; text-align:center; }
 .book-in div[style*="flex-wrap"] { justify-content:center; }
 section { padding:2.2rem 0; }
 .sec-head { margin-bottom:1.8rem; }
@@ -887,6 +890,17 @@ body.menu-open { overflow:hidden; }
 <p style="margin-top:.9rem; font-size:.9rem; color:#4d463d;">New stories by email, free: <a href="https://hiddentokyoexperiences.substack.com/subscribe" target="_blank" rel="noopener" style="color:var(--accent);">subscribe to the Journal</a></p>
 </div>
 </div>
+<!-- SERIAL: Pilgrims, Not Tourists (shown from 2026-12-12 09:00 JST, when Chapter 1 goes live) -->
+<a id="serial" class="serial-card" data-show-after="2026-12-12T00:00:00Z" hidden href="https://hiddentokyoexperiences.substack.com/p/pilgrims-not-tourists-chapter-1-a" target="_blank" rel="noopener" style="display:grid; grid-template-columns:minmax(140px,240px) 1fr; gap:1.4rem; align-items:center; max-width:860px; margin:2.2rem auto 0; background:var(--card); border:1.5px solid var(--accent); border-radius:14px; overflow:hidden; text-decoration:none; color:inherit; box-shadow:0 8px 24px rgba(33,29,26,.10);">
+<img src="serial-ch1-tokiwaso-room.jpg" alt="A room inside the Tokiwaso Manga Museum in Toshima, Tokyo" width="650" height="650" loading="lazy" decoding="async" style="width:100%; height:100%; object-fit:cover; aspect-ratio:1/1;">
+<div style="padding:1.2rem 1.4rem 1.2rem 0;">
+<span class="kicker" style="color:var(--accent);">New weekly serial · Free</span>
+<h3 style="font-size:1.25rem; line-height:1.3; margin:.3rem 0 .5rem;">Pilgrims, Not Tourists — Chapter 1: A Day's Notice</h3>
+<p style="color:#4d463d; font-size:.95rem; margin-bottom:.8rem;">True stories from my weekend tours. A booking with a day's notice, a one-word reply, and an afternoon at the birthplace of manga. A new chapter every Saturday; chapters 1 to 3 are free in full.</p>
+<span class="btn btn-primary">Read Chapter 1 →</span>
+</div>
+</a>
+<script>(function(){var e=document.getElementById('serial');if(e&&Date.now()>=Date.parse(e.getAttribute('data-show-after')))e.hidden=false;})();</script>
 </div>
 </section>
 <section id="journal" style="padding-top:0;"> <div class="wrap"> <div class="sec-head"> <span class="kicker">From the Journal</span> <h2>Fresh stories from the trails</h2> </div> <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1.2rem;">
