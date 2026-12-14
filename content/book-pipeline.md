@@ -19,8 +19,8 @@ PROPOSAL. The owner has agreed to the direction (collect now, decide later). Do 
 | Book 3 | Seasonal guide: what to do in west Tokyo in each month | monthly guides (September to December exist) + seasonal posts | 12 monthly guides |
 
 ## Counts (update every weekly run)
-Last updated: 2026-11-30
-- Blog posts published: 25 (excluding the ebook announcement). Scheduled in `_scheduled/`: 3 (to 2026-12-20).
+Last updated: 2026-12-14
+- Blog posts published: 27 (excluding the ebook announcement). Scheduled in `_scheduled/`: 3 (to 2027-01-03).
 - Monthly guides done: September, October, November, December (4 of 12).
 - Routes with a finished post: Totoro forest, Tokiwaso, Akihabara/Toshima, Hanno (2 posts + one-day post scheduled 12-13), Shakujii, Heirinji, Kiyose farm (+ winter post scheduled 12-20), Spa Japon, Lake Tama cycling, Musashino udon (10 of 12 for Book 2, but each needs an unpublished story and a timetable).
 - Book 1 sales (Payhip, 2026-11-17; 2026-11-23 check not possible: Chrome has no read permission on payhip.com): 6 page views, 0 orders since launch. Too small to judge. Decision point at 60 days (2027-01-02), see claude/b-track-book1-payhip.md section 4.
