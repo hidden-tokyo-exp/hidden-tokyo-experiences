@@ -2,7 +2,7 @@
 
 Each weekly post needs 2-3 real stories from the owner's note posts (https://note.com/hide3399). This file tracks which stories are still unused so topics do not run out.
 
-Last checked note posts up to: 2026-12-14
+Last checked note posts up to: 2026-12-21
 
 ## How to use (every weekly run)
 1. Check note for posts published after the date above. Add each one below (key, date, one-line story, which theme it feeds) and update the date.
@@ -21,10 +21,10 @@ Last checked note posts up to: 2026-12-14
 | 5 | Tokyo bathhouse etiquette for first-timers (Spa Japon) | n7380b487cb25 (used), nab3c3a5a4cbe (used: Minamisawa/Ochiai/Chikurin scouting walk) | scheduled 2026-11-29 |
 | 6 | What do you do on a farm morning in Kiyose? | n24add038346b, nfdcdad478d99, ne2d44eca60cc, nf6434813c2fc; used for winter angle: n0709c9c4ebde (used), n8fa70071fd48 (used), n085851e8ec68 (used), n2b8c03194270 (used) | scheduled 2026-12-20 (winter farm morning) |
 | 7 | One day in Hanno: fermentation, sake and a thousand-year-old poem | n3c0693a506e8 (used), n6a30bec918ea (used) | scheduled 2026-12-13 |
-| 8 | A samurai castle 30 minutes from Ikebukuro (Shakujii), and the man who destroyed it | nd9189ea1a030, n026817633472, n51b5df6e7aea | ready |
+| 8 | A samurai castle 30 minutes from Ikebukuro (Shakujii), and the man who destroyed it | nd9189ea1a030 (photos only), n026817633472 (used), n51b5df6e7aea (used), n1685abcdeac8 (used: museum chronology, delayed guest on a tenth trip) | scheduled 2027-01-10 |
 | 9 | What to do in west Tokyo on a rainy day | n2f4ebb3aef9f (used: JA market, Marusu eggplant tempura label) (+ Spa Japon) | scheduled 2026-12-06 |
 | 10 | The Hanno hike from the anime, walked before anyone else | n777d12ecd00d | ready |
-| 11 | Is this the bathhouse from Spirited Away? (Edo-Tokyo Open Air Museum, Koganei) | nb703efb482c8 | ready |
+| 11 | Is this the bathhouse from Spirited Away? (Edo-Tokyo Open Air Museum, Koganei) | nb703efb482c8 | check first: blog/edo-tokyo-open-air-museum-guide.html was published 2026-11-30 |
 | 12 | Where locals eat near the Totoro forest (Tokorozawa tsukemen) | n33178750aa42 | ready |
 | 13 | No autumn leaves yet? Rice harvest and wild flowers in October | n3f67c6b66d84 | ready (seasonal: Sep-Oct) |
 | 14 | A night at Jingu Stadium: Japanese baseball for first-timers | n6cdfaa1b476e | ready (season: Apr-Sep) |
@@ -43,9 +43,13 @@ Last checked note posts up to: 2026-12-14
 | 28 | A sleeper-train bed in Kiyose's free museum + Kiyose daikon at a local supermarket + oden from the plot | n3ba57807e6d7 (used), n1da990398f25 (used), ncaed08375480 (used) | scheduled 2026-12-27 |
 | 29 | The Yume Kukan train restaurant in Kiyose Chuo Park (owner went inside: purple seats and cider) | n3ba51895d129 (2026-12-08) | ready (pairs with Kiyose farm/museum) |
 | 30 | Oizumi-gakuen south exit: a bamboo named after the owner's wife (personal angle; check with owner before use) | ncb35043f6764 (2026-12-13) | hold |
+| 31 | A walk from Shiinamachi to Iidabashi: Higo Hosokawa Garden's winter rope trees, Munatsuki slope, Basho's hut | nbdfde4d8f2f1 (2026-12-17), naeb7be73de3a (2026-12-18) | ready (season: Dec-Feb for the yukitsuri ropes) |
+| 32 | The only woman at Tokiwaso: Hideko Mizuno, a rainy day with a parent and child from abroad (special exhibition to 2027-03-22) | n1b7e4b5ec499 (2026-12-20) | ready (publish before 2027-03-22; Tokiwaso already covered, keep to this angle) |
+| 33 | Why is it called Totoro's forest? The foundation and Forest No. 1 (a guest from Singapore asked) | nf21f17d802bd (2026-12-20) | ready (avoid repeating #1) |
 | 16 | Around Lake Tama by bike | n6823e8e1e2c6 | low priority (blog/lake-tama-cycling-tokyo.html exists) |
 
 ## note posts not for the blog
+- n09071af08af7 (side-business how-to series, fees, 2026-12-20)
 - n486e0b7cfa8b, n861931603112 (side-business how-to series, 2026-12-13), n7a0eb26496df (operations record, 2026-12-06)
 - n92276abf83f1 (side-business how-to series, 2026-11-27)
 - n32ab595c7fe0, nca1956de28f4 (side-business how-to series, 2026-11-21)
