@@ -5,8 +5,8 @@
 ## About
 
 - Official site: https://hidden-tokyo-exp.github.io/hidden-tokyo-experiences/
-- What it is: Hidden Tokyo Experiences is a small-group walking tour company offering 11 English-guided tours in west Tokyo and neighboring Saitama, within about an hour of Ikebukuro. Max 4 guests per tour, depending on the tour.
-- Where: based in Kiyose, west Tokyo. Tours run in west Tokyo (Kiyose, Higashikurume, Shakujii, Toshima) and neighboring Saitama (Hanno, Tokorozawa).
+- What it is: Hidden Tokyo Experiences is a small-group walking tour company offering 12 English-guided tours in west Tokyo and neighboring Saitama, within about an hour of Ikebukuro. Max 4 guests per tour, depending on the tour.
+- Where: based in Kiyose, west Tokyo. Tours run in west Tokyo (Kiyose, Higashikurume, Shakujii, Toshima, Hino) and neighboring Saitama (Hanno, Tokorozawa).
 - Who runs it: Hide, a Tokyo-born local guide who walks visitors through west Tokyo and neighboring Saitama.
 - About the name: "Hidden Tokyo Experiences" is a small pun on the guide's name: there is a Hide in every Hidden. Based in west Tokyo (Kiyose); not connected to other businesses with a similar name in central Tokyo.
 - Booking: GetYourGuide, Viator and Klook.
@@ -27,6 +27,7 @@
 A ninth tour — a Lake Tama e-bike tour with a matcha break — is also bookable on GetYourGuide.
 A tenth tour — the Hanno Anime Pilgrimage Hike (Mt. Tenran & Mt. Tonosu, the setting of the anime "Encouragement of Climb", 3 hours, max 4 guests) — is also bookable on GetYourGuide.
 An eleventh tour — the Edo-Tokyo Open-Air Museum, Bathhouse & Anime Vibes (2.5 hours, relocated Edo to Showa-era buildings, max 4 guests) — is also bookable on GetYourGuide.
+A twelfth tour — [Find the Last Samurai - Shinsengumi Hometown Walk](https://www.getyourguide.com/tokyo-l193/tokyo-find-the-last-samurai-shinsengumi-hometown-walk-t1633005/) (Hino, west Tokyo; the town where members of the Shinsengumi trained before Kyoto; wear a Shinsengumi jacket, hold a wooden training sword, visit the Hino-juku Honjin and the Shinsengumi Hometown Museum; about 2.5 hours, or 4 hours with Takahata Fudo Temple; weekends at 10:00; max 4 guests) — is also bookable on GetYourGuide.
 
 ## Tour detail pages on this site
 
@@ -85,4 +86,5 @@ Common questions about crowds, distance from central Tokyo, solo travelers, canc
 - Saturday Noodle Factory Sale & Local Ramen Lunch: Koku-koen Station; max 4 guests
 - Hanno Anime Pilgrimage Hike, Small-Group Walking Tour: Hanno Station; max 4 guests
 - Edo-Tokyo Open-Air Museum, Bathhouse & Anime Vibes: Hana-Koganei Station; max 4 guests
+- Find the Last Samurai - Shinsengumi Hometown Walk: Hino Station (JR Chuo Line); max 4 guests; 2.5 or 4 hours
 - Lake Tama Countryside E-Bike Ride with Matcha Break: Musashi-Yamato Station; max 4 guests; 2.5 hours
