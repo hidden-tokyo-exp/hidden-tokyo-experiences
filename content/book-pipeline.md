@@ -20,7 +20,7 @@ PROPOSAL. The owner has agreed to the direction (collect now, decide later). Do 
 
 ## Counts (update every weekly run)
 Last updated: 2026-12-28
-- Blog posts published: 32 (excluding the ebook announcement). Scheduled in `_scheduled/`: 3 (to 2027-01-17).
+- Blog posts published: 29 (excluding the ebook announcement). Scheduled in `_scheduled/`: 3 (to 2027-01-17).
 - Monthly guides done: September, October, November, December (4 of 12).
 - Routes with a finished post: Totoro forest, Tokiwaso, Akihabara/Toshima, Hanno (2 posts + one-day post scheduled 12-13), Shakujii (+ second post scheduled 2027-01-10), Heirinji, Kiyose farm (+ winter post scheduled 12-20), Spa Japon, Lake Tama cycling, Musashino udon, Hino Shinsengumi (scheduled 2027-01-17) (11 of 12 for Book 2, but each needs an unpublished story and a timetable).
 - Book 1 is on Kindle since 2026-12-10 (https://www.amazon.com/dp/B0HVJ6R95J) and the Payhip product is private (KDP Select), so the weekly Payhip check below no longer applies.
