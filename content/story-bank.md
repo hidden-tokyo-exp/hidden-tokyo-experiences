@@ -2,7 +2,7 @@
 
 Each weekly post needs 2-3 real stories from the owner's note posts (https://note.com/hide3399). This file tracks which stories are still unused so topics do not run out.
 
-Last checked note posts up to: 2026-12-21
+Last checked note posts up to: 2026-12-27
 
 ## How to use (every weekly run)
 1. Check note for posts published after the date above. Add each one below (key, date, one-line story, which theme it feeds) and update the date.
@@ -36,7 +36,7 @@ Last checked note posts up to: 2026-12-21
 | 21 | Mt. Fuji from a station-building rooftop in Oizumi-gakuen | n46e4cbdf3091 (used) | scheduled 2027-01-03 |
 | 22 | A Saturday-morning trip to a Tokorozawa noodle factory | neb752aa50c09 (2026-11-21) | ready (can join #12 Tokorozawa tsukemen) |
 | 23 | Making soba by hand in Kiyose (four servings to take home) | n2b8c03194270 (used) | used in #6 (2026-12-20) |
-| 24 | Hijikata Toshizo's hometown: a Monday walk to Takahata Fudo (Hino; links to Shinsengumi course plan) | n44569b8ee185 (2026-11-30) | ready |
+| 24 | Hino: where the Shinsengumi began, before Kyoto (closed Monday -> Takahata Fudo; rainy Friday: honjin, shrine plaque without Hijikata, family tree, toothpick portrait, interpreting for students) | n44569b8ee185 (used), n4efc6739dec4 (used, 2026-12-25) | scheduled 2027-01-17 |
 | 25 | Where is anime actually made? A museum in Suginami | n8f3d86c89e1e (2026-11-27) | ready (manga tour; avoid repeating Toei/Tokiwaso) |
 | 26 | Heirinji late November: the red gate and the approach | n3c7289e93f4b (2026-11-26) | ready (next autumn, or Heirinji update) |
 | 27 | A manga jizo and Doraemon at a 500-year-old temple by Shiinamachi Station (Kongoin) | nb746fe9d99b4 (used) | scheduled 2027-01-03 |
@@ -46,9 +46,12 @@ Last checked note posts up to: 2026-12-21
 | 31 | A walk from Shiinamachi to Iidabashi: Higo Hosokawa Garden's winter rope trees, Munatsuki slope, Basho's hut | nbdfde4d8f2f1 (2026-12-17), naeb7be73de3a (2026-12-18) | ready (season: Dec-Feb for the yukitsuri ropes) |
 | 32 | The only woman at Tokiwaso: Hideko Mizuno, a rainy day with a parent and child from abroad (special exhibition to 2027-03-22) | n1b7e4b5ec499 (2026-12-20) | ready (publish before 2027-03-22; Tokiwaso already covered, keep to this angle) |
 | 33 | Why is it called Totoro's forest? The foundation and Forest No. 1 (a guest from Singapore asked) | nf21f17d802bd (2026-12-20) | ready (avoid repeating #1) |
+| 34 | Digging potatoes on a December farm morning, then tonjiru on the spot (Kiyose farm) | n22577bd895ea (2026-12-27) | ready (winter; avoid repeating #6/#28 anecdotes) |
+| 35 | A rainy day on two small lines: Kokubunji to Seibu Dome (Seibu Tamako/Yamaguchi lines) | n6191eace8903 (2026-12-26) | ready (rainy-day angle; check overlap with #9) |
 | 16 | Around Lake Tama by bike | n6823e8e1e2c6 | low priority (blog/lake-tama-cycling-tokyo.html exists) |
 
 ## note posts not for the blog
+- nf48006ffeeb4, n89b879c1b789 (side-business how-to series, 2026-12-27), n03f7190c52e3 (2026-12-25)
 - n09071af08af7 (side-business how-to series, fees, 2026-12-20)
 - n486e0b7cfa8b, n861931603112 (side-business how-to series, 2026-12-13), n7a0eb26496df (operations record, 2026-12-06)
 - n92276abf83f1 (side-business how-to series, 2026-11-27)
